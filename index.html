@@ -12,7 +12,7 @@
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <title>Metro M2 kuulutukset</title>
     <link rel="manifest" href="manifest.json">
-    <link rel="stylesheet" type="text/css" href="style.css?v=5">
+    <link rel="stylesheet" type="text/css" href="style.css?v=6">
 </head>
 <body> 
     <main class="app-shell">
@@ -73,6 +73,25 @@
                 // Lisää muut asemat tähän
             ];
             let audio_index = 0;
+
+            function syncAppViewport() {
+                const viewport = window.visualViewport;
+                const width = viewport ? viewport.width : window.innerWidth;
+                const height = viewport ? viewport.height : window.innerHeight;
+
+                document.documentElement.style.setProperty("--app-width", `${width}px`);
+                document.documentElement.style.setProperty("--app-height", `${height}px`);
+                document.documentElement.style.setProperty("--app-top", `${viewport ? viewport.offsetTop : 0}px`);
+                document.documentElement.style.setProperty("--app-left", `${viewport ? viewport.offsetLeft : 0}px`);
+            }
+
+            syncAppViewport();
+            window.addEventListener("resize", syncAppViewport);
+            window.addEventListener("orientationchange", syncAppViewport);
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener("resize", syncAppViewport);
+                window.visualViewport.addEventListener("scroll", syncAppViewport);
+            }
 
             document.getElementById("playButton").addEventListener("click", function() {
                 if (audio_index >= audio_files.length) {
