@@ -102,17 +102,23 @@
   }
 
   body { 
+    position: fixed;
+    inset: 0;
     font-family: var(--font-family-default);
     font-size: var(--fs-400);
     color: var(--clr-neutral-700);
     overflow: hidden;
     overscroll-behavior: none;
+    touch-action: none;
   }
 
   .app-shell {
-    width: 100%;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
     height: 100vh;
     height: 100dvh;
+    min-height: -webkit-fill-available;
     background: var(--gradient-tausta);
     background-size: cover;
   }

@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="background" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#007ac9"/>
-      <stop offset="1" stop-color="#81c9ff"/>
+    <linearGradient id="metro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fa4616"/>
+      <stop offset="1" stop-color="#c33e1c"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#background)"/>
-  <rect x="112" y="112" width="288" height="288" fill="#fa4616"/>
+  <rect width="512" height="512" fill="url(#metro)"/>
   <text x="256" y="256" fill="#ffffff" text-anchor="middle" dominant-baseline="central"
-        font-family="Helvetica, Arial, sans-serif" font-size="220" font-weight="800">M</text>
+        font-family="Helvetica, Arial, sans-serif" font-size="280" font-weight="800">M</text>
 </svg>
