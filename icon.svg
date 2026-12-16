@@ -11,6 +11,6 @@
   </defs>
   <rect width="512" height="512" rx="96" fill="url(#background)"/>
   <rect x="96" y="96" width="320" height="320" rx="18" fill="url(#letter)"/>
-  <text x="256" y="354" fill="#ffffff" text-anchor="middle"
+  <text x="256" y="256" fill="#ffffff" text-anchor="middle" dominant-baseline="central"
         font-family="Helvetica, Arial, sans-serif" font-size="300" font-weight="800">M</text>
 </svg>
