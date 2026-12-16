@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#007ac9">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Metro M2 kuulutukset</title>
-    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" type="text/css" href="style.css?v=2">
 </head>
 <body> 
     <main>
@@ -74,8 +78,13 @@
                 
                 var kappale = audio_files[audio_index];
                 document.getElementById("audioPlayer").src = kappale;
-                document.getElementById("audioPlayer").load();
+                    document.getElementById("audioPlayer").load();
                 document.getElementById("audioPlayer").play();
+
+                if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen().catch(() => {});
+                }
+
                 audio_index++;
                 
                 // Päivitä seuraavana tulevan aseman nimi

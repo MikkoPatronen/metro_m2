@@ -1,0 +1,9 @@
+{
+  "name": "Metro M2 kuulutukset",
+  "short_name": "M2",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#007ac9",
+  "theme_color": "#007ac9",
+  "orientation": "any"
+}
