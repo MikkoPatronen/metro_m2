@@ -12,10 +12,10 @@
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <title>Metro M2 kuulutukset</title>
     <link rel="manifest" href="manifest.json">
-    <link rel="stylesheet" type="text/css" href="style.css?v=3">
+    <link rel="stylesheet" type="text/css" href="style.css?v=4">
 </head>
 <body> 
-    <main>
+    <main class="app-shell">
         <div class="result-summary">
             
             <div class="results grid-flow" data-spacing="large">
@@ -29,7 +29,7 @@
 
                 <h1 class="section-title">M2 METROMATKA</h1>
 
-                <button class="button", id="playButton">Seuraavana:</button>
+                <button class="button" id="playButton">Seuraavana:</button>
 
                 <div class="infotaulu"> 
                     <div class="teksti" id="audioName">
@@ -45,7 +45,7 @@
 
 
         <script>
-            var audio_files = [
+            const audio_files = [
                 "Rautatientori.mp3",
                 "Kaisaniemi.mp3",
                 "Hakaniemi.mp3",
@@ -72,16 +72,16 @@
                 "Ruoholahti.mp3"
                 // Lisää muut asemat tähän
             ];
-            var audio_index = 0;
+            let audio_index = 0;
 
             document.getElementById("playButton").addEventListener("click", function() {
                 if (audio_index >= audio_files.length) {
                     audio_index = 0;
                 }
                 
-                var kappale = audio_files[audio_index];
+                const kappale = audio_files[audio_index];
                 document.getElementById("audioPlayer").src = kappale;
-                    document.getElementById("audioPlayer").load();
+                document.getElementById("audioPlayer").load();
                 document.getElementById("audioPlayer").play();
 
                 if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
@@ -91,7 +91,7 @@
                 audio_index++;
                 
                 // Päivitä seuraavana tulevan aseman nimi
-                var audioNameElement = document.getElementById("audioName");
+                const audioNameElement = document.getElementById("audioName");
                 audioNameElement.textContent = kappale.toUpperCase().replace(".MP3", "").replace("_", " ");
             });
             </script>
