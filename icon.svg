@@ -4,13 +4,9 @@
       <stop offset="0" stop-color="#007ac9"/>
       <stop offset="1" stop-color="#81c9ff"/>
     </linearGradient>
-    <linearGradient id="letter" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#c33e1c"/>
-      <stop offset="1" stop-color="#fa4616"/>
-    </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="96" fill="url(#background)"/>
-  <rect x="96" y="96" width="320" height="320" rx="18" fill="url(#letter)"/>
+  <rect width="512" height="512" fill="url(#background)"/>
+  <rect x="112" y="112" width="288" height="288" fill="#fa4616"/>
   <text x="256" y="256" fill="#ffffff" text-anchor="middle" dominant-baseline="central"
-        font-family="Helvetica, Arial, sans-serif" font-size="300" font-weight="800">M</text>
+        font-family="Helvetica, Arial, sans-serif" font-size="220" font-weight="800">M</text>
 </svg>
