@@ -94,18 +94,32 @@
     max-width: 100%;
   } */
   
+  html,
+  body {
+    min-height: 100%;
+  }
+
   body { 
     font-family: var(--font-family-default);
     font-size: var(--fs-400);
     color: var(--clr-neutral-700);
     min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--gradient-tausta);
+    background-attachment: fixed;
+    background-size: cover;
     place-items: center;
+  }
+
+  main {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
   }
   
   @media (min-width: 600px) {
     body {
       display: grid;
-      /* place-items: center; */
     }
 }
 
@@ -128,6 +142,7 @@
 
 .section-title {
     text-align: center;
+    white-space: nowrap;
     font-weight: var(--fw-bold);
     font-size: var(--fs-600);
     color: rgb(255,255,255);
@@ -155,25 +170,21 @@
     /* min-width: 100vw; */
     /* min-height: 100vh; */
     display: grid;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
     place-items: center;
     align-content: center;
-    /* background: rgb(255, 176, 31); */
-    /* background: var(--bussi-sininen); */
-    background: var(--gradient-tausta);
-    border-radius: var(--border-radius);
+    border-radius: 0;
 }
 
 @media (min-width: 600px) {
     .result-summary {
-        margin-inline: 1rem;
-        grid-template-columns: 1fr 1fr;
-        border-radius: var(--border-radius);
-        /* background: var(--bussi-oranssi); */
-        /* background: rgb(255, 176, 31); */
-        /* background: var(--clr-accent-2); */
+        grid-template-columns: 14rem 26rem;
+        column-gap: 0.5rem;
+        justify-content: center;
+        border-radius: 0;
         overflow: hidden;
-        box-shadow: .5rem 1rem 3rem 
-        hsl(var(--clr-neutral-hsl-700), .2);
     }
 }
 
@@ -191,8 +202,16 @@
 
 @media (min-width: 600px) {
     .results {
+        width: 14rem;
+        padding-inline: 0;
         border-radius: var(--border-radius);
         /* overflow: hidden; */
+    }
+
+    .summary {
+        width: 26rem;
+        max-width: 26rem;
+        justify-self: start;
     }
 }
 
